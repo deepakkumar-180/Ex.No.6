@@ -4,13 +4,13 @@
 # Register no.
 # Aim: Write and implement Python code that integrates with multiple AI tools to automate the task of interacting with APIs, comparing outputs, and generating actionable insights with Multiple AI Tools
 
-# AI Tools Required:
+# 1 AI Tools Required:
 <p>ChatGPT
 
 Google Gemini
 
 Claude</p>
-# Explanation:
+# 2 Explanation:
 Experiment the persona pattern as a programmer for any specific applications related with your interesting area. 
 Generate the outoput using more than one AI tool and based on the code generation analyse and discussing that. 
 Learnerss generate
@@ -165,11 +165,53 @@ Average: 86.6
 Grade: B
 Status: PASS</P>
 
+# 5. BUG IDENTIFICATION AND DEBUGGING
+<H4>Prompt:</H4>
+<P>Act as a debugging expert. Identify possible errors in the student performance program and suggest corrections.</P>
+<H4>Identified Bugs:
+</H4>
+<P>Negative marks may be accepted.
 
+Marks above 100 may be accepted.
 
+Invalid inputs may cause errors.
+
+Every subject must have a minimum passing mark.
+
+Solution: Input validation and error handling were added to improve program reliability.
+
+</P>
+
+# 6. CODE OPTIMIZATION
+<H4>Prompt:</H4>
+<P>Optimize the Python program to improve readability and efficiency</P>
+<H4>Optimized Code:</H4>
+
+```
+def result(marks):
+    avg = sum(marks) / len(marks)
+
+    grade = "A" if avg >= 90 else "B" if avg >= 75 else "C" if avg >= 60 else "F"
+
+    status = "PASS" if all(m >= 35 for m in marks) else "FAIL"
+
+    return avg, grade, status
+
+print(result([85, 90, 78, 88, 92]))
+
+```
+# 7. COMPLEXITY ANALYSIS
+<img width="697" height="318" alt="image" src="https://github.com/user-attachments/assets/2d29bcbd-0b25-48cb-93ee-662ea940a7a9" />
+# 8. UNIT TESTING
+<img width="782" height="237" alt="image" src="https://github.com/user-attachments/assets/995373c8-1de9-4c85-abe0-7e1b201dd1af" />
+# 9. AI TOOLS COMPARISON
+<img width="813" height="252" alt="image" src="https://github.com/user-attachments/assets/ebff9a6d-c1b4-4092-a129-8465e5cd582c" />
+# 10. MANUAL CODING VS AI CODING
+
+<img width="740" height="312" alt="image" src="https://github.com/user-attachments/assets/2f335357-e937-4dc8-b8ee-b74faa2dd168" />
 
 
 # Conclusion:
-
+<P>In this experiment, multiple AI tools were used for programming, debugging and code optimization. Python, C and Java code generation was explored. The results show that AI tools reduce coding time, identify errors and help generate test cases. Human verification is necessary to ensure code correctness.</P>
 
 # Result: The corresponding Prompt is executed successfully.
